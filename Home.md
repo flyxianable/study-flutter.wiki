@@ -7,7 +7,7 @@ Welcome to the study-flutter wiki!
 
        用于不需要维护状态的场景，它通常在build方法中通过嵌套其他 widget 来构建UI，在构建过程中会递归的构建其嵌套的 widget 
 
-   ## 二、StatelessWidget
+   ## 二、StatefulWidget
        
        ###1、类定义
 
@@ -34,13 +34,5 @@ Welcome to the study-flutter wiki!
       
       
      ![image](https://user-images.githubusercontent.com/2321886/198873912-65c3bf0a-e2df-498a-aa9d-5a456a40a0b2.png) 
-
-
-
-        
-       
-
-
-一、flutter生命周期
 
 
