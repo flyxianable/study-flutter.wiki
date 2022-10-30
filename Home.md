@@ -34,3 +34,16 @@ Welcome to the study-flutter wiki!
       
         ![state生命周期](https://raw.githubusercontent.com/flyxianable/study-flutter/main/state%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.jpg)
 
+       ## 三、路由
+
+       见代码示例
+
+    //跳转页面
+    Navigator.push(
+
+      context,
+
+      MaterialPageRoute(builder: (context) => Echo(text: "hi, Echo text", background: Colors.red)),
+
+    );
+
