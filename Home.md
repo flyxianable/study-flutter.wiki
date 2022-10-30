@@ -32,5 +32,5 @@ Welcome to the study-flutter wiki!
         
         4、State生命周期
       
-        ![state生命周期](https://github.com/flyxianable/study-flutter/blob/main/state%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.webp)
+        ![state生命周期](https://raw.githubusercontent.com/flyxianable/study-flutter/main/state%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.jpg)
 
