@@ -1,8 +1,11 @@
 ##  flutter学习汇总
 
+参考：https://book.flutterchina.club/chapter2/
+     https://juejin.cn/post/6844903874617147399
+
 ###  一、StatelessWidget和StatefulWidget
 
-https://github.com/flyxianable/study-flutter/wiki/FirstPage
+  https://github.com/flyxianable/study-flutter/wiki/StatelessWidget%E5%92%8CStatefulWidget
 
 ### 二、StatefulWidget的生命周期
 
