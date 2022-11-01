@@ -1,4 +1,4 @@
-# State生命周期介绍
+# StatefulWidget 生命周期介绍
 
 参考：https://juejin.cn/post/6844903874617147399
 
@@ -61,9 +61,9 @@
 
 initState 是相反的。
 
-     三、真机测试打印日志
+     ## 三、真机测试打印日志
 
-    1、进入页面调用顺序
+   ###  1、进入页面调用顺序
 
       I/flutter (21668): createState
 
@@ -77,8 +77,11 @@ initState 是相反的。
 
        I/flutter (21668): addPostFrameCallback
 
-   2、关闭页面调用顺序
+   ### 2、关闭页面调用顺序
 
      I/flutter (21668): deactivate
 
      I/flutter (21668): dispose
+
+      
+      
