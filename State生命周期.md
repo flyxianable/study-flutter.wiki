@@ -60,3 +60,25 @@
     当 View 不需要再显示，从渲染树中移除的时候，State 就会永久的从渲染树中移除，就会调用 dispose 生命周期，这时候就可以在 dispose 里做一些取消监听、动画的操作，和 
 
 initState 是相反的。
+
+     三、真机测试打印日志
+
+    1、进入页面调用顺序
+
+      I/flutter (21668): createState
+
+      I/flutter (21668): initState
+
+      I/flutter (21668): _startTimer
+
+      I/flutter (21668): didChangeDependencies
+
+      I/flutter (21668): build
+
+       I/flutter (21668): addPostFrameCallback
+
+   2、关闭页面调用顺序
+
+     I/flutter (21668): deactivate
+
+     I/flutter (21668): dispose
