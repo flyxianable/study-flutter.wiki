@@ -1,8 +1,6 @@
 Welcome to the study-flutter wiki!
 
-     参考：https://book.flutterchina.club/chapter2/
-          https://juejin.cn/post/6844903874617147399
-
+     
    ## 一、StatelessWidget
 
        用于不需要维护状态的场景，它通常在build方法中通过嵌套其他 widget 来构建UI，在构建过程中会递归的构建其嵌套的 widget 
