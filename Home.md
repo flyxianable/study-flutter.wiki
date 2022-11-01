@@ -31,8 +31,8 @@ Welcome to the study-flutter wiki!
         一个 StatefulWidget 类会对应一个 State 类，State表示与其对应的 StatefulWidget 要维护的状态。
         
         4、State生命周期
-      
-        ![state生命周期](https://github.com/flyxianable/study-flutter/blob/main/state%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F.jpg)
+
+![state life](https://github.com/flyxianable/study-flutter/blob/main/stateLifeRecycle.jpg)
 
        ## 三、路由
 
