@@ -34,11 +34,12 @@
 
   ### 5、addPostFrameCallback
 
-    StatefulWidget渲染结束的回调，只会被调用一次，之后 StatefulWidget 需要刷新 UI 也不会被调用，addPostFrameCallback 的使用方法是在 initState 里添加回调：
+    StatefulWidget渲染结束的回调，只会被调用一次，之后 StatefulWidget 需要刷新 UI 也不会被调用，
+    addPostFrameCallback 的使用方法是在 initState 里添加回调：
 
       @override
   void initState() {
-    // TODO: implement initState
+
     super.initState();
 
     SchedulerBinding.instance.addPostFrameCallback((timeStamp) {
