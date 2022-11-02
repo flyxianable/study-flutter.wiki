@@ -16,7 +16,7 @@
 
      因为Row和Column都继承自Flex，所以Expand也可以作为它们的子组件
 
-     ### 【示例】
+     ### 【示例】 见flexDemo.dart
 
      Flex(
           direction: Axis.horizontal,
