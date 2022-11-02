@@ -23,6 +23,10 @@ https://github.com/flyxianable/study-flutter/wiki/%E8%AE%A1%E6%97%B6%E5%99%A8%E7
 
 https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6-%E7%AC%AC%E4%B8%80%E7%AB%A0-Flex%E5%92%8CExpand
 
+### 六、UI组件 第二章 流布局Wrap
+
+https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6-%E7%AC%AC%E4%BA%8C%E7%AB%A0--%E6%B5%81%E5%B8%83%E5%B1%80Wrap
+
 
 
   
