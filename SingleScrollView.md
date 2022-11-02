@@ -49,7 +49,7 @@
 ![image](https://user-images.githubusercontent.com/2321886/199465247-6c24087c-b565-4fe5-819c-e6a7cc26246d.png)
 
 
- 2、有间距的效果
+ 2、有间距的效果 （将注释代码放开就可以了）
 
 ![image](https://user-images.githubusercontent.com/2321886/199465632-b78f980e-2ced-4db5-88b7-bd8a65bd4351.png)
 
