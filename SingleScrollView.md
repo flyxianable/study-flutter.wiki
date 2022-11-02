@@ -3,6 +3,8 @@
 
 示例： 见代码SingScrollDemo.dart
 
+      通过给Column子元素加上padding，然字母超过一屏幕。
+
         Scrollbar(
 
           child: SingleChildScrollView(
@@ -19,13 +21,37 @@
 
                         str .split("")
      
-                        .map((e) => Padding(
-             
-                                    padding: EdgeInsets.only(bottom: 10),
+                        .map((e) => 
 
-                                   child: Text(e)),
+                                    //注释掉padding，则是字母没有间距的效果
+
+                                    //Padding(  
+             
+                                    //padding: EdgeInsets.only(bottom: 10),
+
+                                   //child: 
+
+                                   Text(e)
+     
+                                  //),
+
                         ).toList(),
                   ),
                 )),
           ),
+
+
+ 【效果】
+
+  1、没有间距的效果
+
+  
+![image](https://user-images.githubusercontent.com/2321886/199465247-6c24087c-b565-4fe5-819c-e6a7cc26246d.png)
+
+
+ 2、有间距的效果
+
+![image](https://user-images.githubusercontent.com/2321886/199465632-b78f980e-2ced-4db5-88b7-bd8a65bd4351.png)
+
+
 
