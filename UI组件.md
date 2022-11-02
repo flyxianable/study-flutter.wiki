@@ -41,7 +41,8 @@
 
 效果：
 
-![image](https://user-images.githubusercontent.com/2321886/199388864-7b38e267-b9f6-4297-8204-951661a3946f.png)
+![image](https://user-images.githubusercontent.com/2321886/199389483-87b904bd-ba63-40bb-a2ca-32b8b68cebf1.png)
+
 
 Flex结合Expand的felx属性使用，这不就是android里的weight属性吗？按权重分配空间的概念。
 
