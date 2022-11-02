@@ -45,6 +45,8 @@
 
 Flex结合Expand的felx属性使用，这不就是android里的weight属性吗？按权重分配空间的概念。
 
+将Flex换成Row，删除direction属性，效果是一样的。
+
 
 
      
