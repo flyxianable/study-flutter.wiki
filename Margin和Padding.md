@@ -32,3 +32,22 @@
 **【效果】**
 
 ![image](https://user-images.githubusercontent.com/2321886/199394542-afbf2919-e5e7-41ce-adb9-cfc142c98916.png)
+
+### 2、Padding示例
+
+     Center(
+          child:
+          Container(
+            padding: const EdgeInsets.all(40),
+            color: Colors.blue,
+            child:
+            Text("hi you boy"),
+          ),
+        )
+
+【效果】
+
+![image](https://user-images.githubusercontent.com/2321886/199395751-00861b9c-7b8a-47e9-b37f-5ddff5089185.png)
+
+
+
