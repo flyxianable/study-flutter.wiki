@@ -1,8 +1,6 @@
-# UI组件
+# UI组件 第一章 Flex和Expand
 
-## 一、Flex和Expand
-
-   ### 1、Flex组件
+   ### 一、Flex组件
 
       可以沿着水平或垂直方向排列子组件
 
@@ -10,7 +8,7 @@
 
       Flex本身功能是很强大的，它也可以和Expanded组件配合实现弹性布局。
 
-  ### 2、Expand组件
+  ### 二、Expand组件
 
      Expand只能作为Flex的子组件，他可以按比例拉伸子组件所占的空间。
 
@@ -39,10 +37,11 @@
         ),
 
 
-效果：
+**【效果】**
 
 ![image](https://user-images.githubusercontent.com/2321886/199389483-87b904bd-ba63-40bb-a2ca-32b8b68cebf1.png)
 
+**【tips】**
 
 Flex结合Expand的felx属性使用，这不就是android里的weight属性吗？按权重分配空间的概念。
 
