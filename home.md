@@ -31,6 +31,13 @@ https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6-%E7%AC%AC
 
 https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6-%E7%AC%AC%E4%B8%89%E7%AB%A0-Margin%E5%92%8CPadding
 
+### 八、UI组件 第四章 装饰容器
+
+https://github.com/flyxianable/study-flutter/wiki/%E8%A3%85%E9%A5%B0%E5%AE%B9%E5%99%A8
+
+### 九、UI组件 第五章 transform 变换
+
+https://github.com/flyxianable/study-flutter/wiki/transform-%E7%BB%84%E4%BB%B6
 
 
   
