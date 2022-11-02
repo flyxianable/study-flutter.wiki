@@ -1,7 +1,19 @@
 
 ## 流布局简单来说就是自动折航，按照从左到右，从上到下的顺序
 
-### 【示例】见wrapDemo.dart
+### 一、参数说明
+
+spacing：主轴方向子widget的间距
+
+runSpacing：纵轴方向的间距
+
+alignment：横轴方向对齐方式
+
+runAlignment：纵轴方向的对齐方式
+
+### 二、示例
+
+**见wrapDemo.dart**
 
       Wrap(
           spacing: 4,
