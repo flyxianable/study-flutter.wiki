@@ -193,7 +193,7 @@ SingleChildScrollView(
     );
   }
 
-【divide 分割法， 封装不封装都可以】
+【divide 分割栏， 封装不封装都可以】
   Widget buildDivider(){
     return Divider(
       height: 2.0,
@@ -237,6 +237,7 @@ SingleChildScrollView(
 见https://github.com/flyxianable/study-flutter/wiki/%E7%94%A8listview%E6%9B%BF%E6%8D%A2SingleChildScrollView
 
 展示效果跟image fit那一章节一样
+
 【效果】
 
 ![image](https://user-images.githubusercontent.com/2321886/199645802-c2021f28-4abe-46d5-8df9-b8a0be99e33a.png)
