@@ -45,7 +45,7 @@ https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6%E4%B9%8BS
 
 十一、UI组件之Image的fit填充方式
 
-https://github.com/flyxianable/study-flutter/wiki/Image-fit
+https://github.com/flyxianable/study-flutter/wiki/Image-fit-%E5%9B%BE%E7%89%87%E5%A1%AB%E5%85%85%E6%96%B9%E5%BC%8F
 
 
   
