@@ -1,4 +1,4 @@
-SingleChildScrollView 多个子项内容相似或者具有共性时，可以使用listview替换，代码更少
+SingleChildScrollView 多个子项内容相似或者具有共性时，可以使用listview替换，代码更少，更简洁了。
 
 见 scrollToListview.dart
 
