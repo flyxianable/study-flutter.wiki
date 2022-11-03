@@ -13,18 +13,31 @@
 编写一个demo，来看一下各种样式的区别
 
 SingleChildScrollView(
+
           // child: Padding(
+
           //   padding: const EdgeInsets.all(20),
+
           child: Column(
+
             children: [
+
               buildImageFit(BoxFit.contain),
+
               buildDivider(),
+
               buildImageFit(BoxFit.cover),
+
               buildDivider(),
+
               buildImageFit(BoxFit.fill),
+
               buildDivider(),
+
               buildImageFit(BoxFit.fitWidth),
+
               buildDivider(),
+
               buildImageFit(BoxFit.fitHeight),
             ],
           ),
