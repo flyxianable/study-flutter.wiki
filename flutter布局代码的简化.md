@@ -233,3 +233,9 @@ SingleChildScrollView(
    
 **【注；item相似也可以用listview实现，下节我们来试试】**
 
+展示效果跟image fit那一章节一样
+【效果】
+
+![image](https://user-images.githubusercontent.com/2321886/199645802-c2021f28-4abe-46d5-8df9-b8a0be99e33a.png)
+![image](https://user-images.githubusercontent.com/2321886/199645896-d8847f8e-6514-4e48-b8b3-2d0ac8b31ecf.png)
+
