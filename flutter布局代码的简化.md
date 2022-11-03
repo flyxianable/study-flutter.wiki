@@ -1,7 +1,9 @@
 ### 简化心得：将可以抽成Widget的尽量抽出来。
 ### 用图片fit的示例来进行说明
 
-### 一、未简化的代码 见ImageComplexDemo
+### 一、未简化的代码 
+
+**见ImageComplexDemo.dart**
 
 SingleChildScrollView(
          
