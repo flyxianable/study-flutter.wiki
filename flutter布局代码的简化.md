@@ -232,6 +232,7 @@ SingleChildScrollView(
         ),
    
 **【注；item相似也可以用listview实现，下节我们来试试】**
+见https://github.com/flyxianable/study-flutter/wiki/%E7%94%A8listview%E6%9B%BF%E6%8D%A2SingleChildScrollView
 
 展示效果跟image fit那一章节一样
 【效果】
