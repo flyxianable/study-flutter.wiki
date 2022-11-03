@@ -39,13 +39,17 @@ https://github.com/flyxianable/study-flutter/wiki/%E8%A3%85%E9%A5%B0%E5%AE%B9%E5
 
 https://github.com/flyxianable/study-flutter/wiki/transform-%E7%BB%84%E4%BB%B6
 
-十、UI组件 之 SingleScrollView
+### 十、UI组件 之 SingleScrollView
 
 https://github.com/flyxianable/study-flutter/wiki/UI%E7%BB%84%E4%BB%B6%E4%B9%8BSingleScrollView
 
-十一、UI组件之Image的fit填充方式
+### 十一、UI组件之Image的fit填充方式
 
 https://github.com/flyxianable/study-flutter/wiki/Image-fit-%E5%9B%BE%E7%89%87%E5%A1%AB%E5%85%85%E6%96%B9%E5%BC%8F
+
+十二、UI组件之布局简化方法
+
+https://github.com/flyxianable/study-flutter/wiki/flutter%E5%B8%83%E5%B1%80%E4%BB%A3%E7%A0%81%E7%9A%84%E7%AE%80%E5%8C%96
 
 
   
