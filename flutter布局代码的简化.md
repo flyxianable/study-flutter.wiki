@@ -151,6 +151,8 @@ SingleChildScrollView(
           // ),
         ),
 
+**【❗️布局代码非常冗余，看起来头大】**
+
 ### 二、布局代码简化
 
  ####   1、分析：
@@ -159,7 +161,7 @@ SingleChildScrollView(
 
   ####  2、找到相似点，抽取方法。
 
-   flutter所有的组件都是Widget，所以返回值是Widget就可以，因为fit不同，然后把fit当作参数传过来就好了，然后中间的实现部分将之前的复制过来，改改就可以了。很简单
+   flutter所有的组件都是Widget，所以返回值是Widget就可以，因为fit不同，我们把fit当作参数传过来就好了，我们中间的实现部分将之前的复制过来，改改就可以了。很简单吧。
 
      Widget buildImageFit(BoxFit boxFit) {
 
