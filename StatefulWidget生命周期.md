@@ -18,12 +18,15 @@
 
      initState 是 StatefulWidget 创建完后调用的第一个方法，而且只执行一次，类似于 Android 的 onCreate、iOS 的 viewDidLoad()。
 
-     所以在这里 View 并没有渲染，但是这时 StatefulWidget 已经被加载到渲染树里了，这时 StatefulWidget 的 mount 的值会变为 true，直到 dispose 调用的时候才会变为 false。
-    可以在 initState 里做一些初始化的操作。
+     所以在这里 View 并没有渲染，但是这时 StatefulWidget 已经被加载到渲染树里了，这时 StatefulWidget 的 mount 的值会变为 true，
+
+直到 dispose 调用的时候才会变为 false。可以在 initState 里做一些初始化的操作。
    
   ### 3、didChangeDependencies
 
-    当 StatefulWidget 第一次创建的时候，didChangeDependencies 方法会在 initState 方法之后立即调用，之后当 StatefulWidget 刷新的时候，就不会调用了，除非你的 StatefulWidget 依赖的 InheritedWidget 发生变化之后，didChangeDependencies 才会调用，所以 didChangeDependencies 有可能会被调用多次。
+    当 StatefulWidget 第一次创建的时候，didChangeDependencies 方法会在 initState 方法之后立即调用，之后当 StatefulWidget 刷新的时候，就不会调用了，
+
+除非你的 StatefulWidget 依赖的 InheritedWidget 发生变化之后，didChangeDependencies 才会调用，所以 didChangeDependencies 有可能会被调用多次。
 
 
    ### 4、build(BuildContext context)
@@ -43,6 +46,7 @@
     super.initState();
 
     SchedulerBinding.instance.addPostFrameCallback((timeStamp) {
+
       print("addPostFrameCallback");
     });
 
