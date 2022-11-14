@@ -24,9 +24,13 @@
    
   ### 3、didChangeDependencies
 
-    当 StatefulWidget 第一次创建的时候，didChangeDependencies 方法会在 initState 方法之后立即调用，之后当 StatefulWidget 刷新的时候，就不会调用了，
+    当 StatefulWidget 第一次创建的时候，didChangeDependencies 方法会在 initState 方法之后立即调用，
 
-除非你的 StatefulWidget 依赖的 InheritedWidget 发生变化之后，didChangeDependencies 才会调用，所以 didChangeDependencies 有可能会被调用多次。
+之后当 StatefulWidget 刷新的时候，就不会调用了，
+
+除非你的 StatefulWidget 依赖的 InheritedWidget 发生变化之后，didChangeDependencies 才会调用，
+
+所以 didChangeDependencies 有可能会被调用多次。
 
 
    ### 4、build(BuildContext context)
