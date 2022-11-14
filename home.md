@@ -80,6 +80,10 @@ https://github.com/flyxianable/study-flutter/wiki/flutter%E7%82%B9%E5%87%BB%E4%B
 
 https://github.com/flyxianable/study-flutter/wiki/%E5%AF%BC%E8%88%AA%E8%BF%94%E5%9B%9E%E6%8B%A6%E6%88%AA
 
+### 14、json转dart实体类
+
+https://app.quicktype.io/
+
 
 
   
