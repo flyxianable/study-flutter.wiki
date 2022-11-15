@@ -84,6 +84,10 @@ https://github.com/flyxianable/study-flutter/wiki/%E5%AF%BC%E8%88%AA%E8%BF%94%E5
 
 https://app.quicktype.io/
 
+15、flutter配置设置记录
+
+https://github.com/flyxianable/study-flutter/wiki/flutter-%E9%85%8D%E7%BD%AE
+
 
 
   
