@@ -1,12 +1,10 @@
 **参考：https://blog.csdn.net/weixin_45365889/article/details/102570765**
 
+编写登录页面和接口请求 www.wanandroid.com 网站
+
 **代码见lib/common下的Wanandroid**
 
 ## 一、登录页面
-
-
-
-
 
 class LoginRoute extends StatefulWidget {
 
@@ -109,8 +107,6 @@ class _LoginState extends State<LoginRoute> {
   }
 }
 
-
-
 ## 二、编写登录请求方法
 
 class Wanandroid{
@@ -170,6 +166,7 @@ json复制到左边的 “1” 区， 可以在“1”区 给你的实体类起�
 
 ![image](https://user-images.githubusercontent.com/2321886/201826751-4a97ed45-7994-466b-bdae-c2516d1dacde.png)
 
+
 ## 五、使用网站生成的代码创建实体类
 
 **没有初始化的需要加 符号 ？处理一下**
@@ -182,132 +179,7 @@ String wanUserToJson(WanUser data) => json.encode(data.toJson());
 
 class WanUser {
 
-  WanUser({
-    this.data,
-
-    this.errorCode = 0,
-
-    this.errorMsg,
-
-  });
-
-  Data? data;
-
-  int errorCode;
-
-  String? errorMsg;
-
-  factory WanUser.fromJson(Map<String, dynamic> json) => WanUser(
-
-    data: Data.fromJson(json["data"]),
-
-    errorCode: json["errorCode"],
-
-    errorMsg: json["errorMsg"],
-  );
-
-  Map<String, dynamic> toJson() => {
-
-    "data": data!.toJson(),
-
-    "errorCode": errorCode,
-
-    "errorMsg": errorMsg,
-  };
-}
-
-class Data {
-
-  Data({
-    this.admin = false,
-
-    this.chapterTops,
-
-    this.coinCount = 0,
-
-    this.collectIds,
-
-    this.email,
-
-    this.icon,
-
-    this.id = 0,
-
-    this.nickname,
-
-    this.password,
-
-    this.publicName,
-
-    this.token,
-
-    this.type = 0,
-
-    this.username,
-  });
-
-  bool admin;
-  List<dynamic>? chapterTops;
-
-  int coinCount;
-
-  List<dynamic>? collectIds;
-
-  String? email;
-
-  String? icon;
-
-  int id;
-
-  String? nickname;
-
-  String? password;
-
-  String? publicName;
-
-  String? token;
-
-  int type;
-
-  String? username;
-
-  factory Data.fromJson(Map<String, dynamic> json) => Data(
-
-    admin: json["admin"],
-
-    chapterTops: List<dynamic>.from(json["chapterTops"].map((x) => x)),
-
-    coinCount: json["coinCount"],
-
-    collectIds: List<dynamic>.from(json["collectIds"].map((x) => x)),
-
-    email: json["email"],
-    icon: json["icon"],
-    id: json["id"],
-    nickname: json["nickname"],
-    password: json["password"],
-    publicName: json["publicName"],
-    token: json["token"],
-    type: json["type"],
-    username: json["username"],
-  );
-
-  Map<String, dynamic> toJson() => {
-
-    "admin": admin,
-    "chapterTops": List<dynamic>.from(chapterTops!.map((x) => x)),
-    "coinCount": coinCount,
-    "collectIds": List<dynamic>.from(collectIds!.map((x) => x)),
-    "email": email,
-    "icon": icon,
-    "id": id,
-    "nickname": nickname,
-    "password": password,
-    "publicName": publicName,
-    "token": token,
-    "type": type,
-    "username": username,
-  };
+  //省略
 }
 
 ## 六、使用实体类解析json
@@ -348,6 +220,21 @@ class Wanandroid{
   }
 
 }
+
+## 七、补充onLogin方法代码
+
+  void onLogin() async{
+
+     WanUser user = await Wanandroid().login(nameController.text, pwdController.text);
+
+     if(user != null && user.data != null){
+
+       print("user = " + user.data!.nickname.toString());
+
+     }
+  }
+
+
 
 
 
