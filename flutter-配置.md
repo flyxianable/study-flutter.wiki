@@ -19,3 +19,7 @@
 
 (2) Delete all the content (no worries!)
 
+## 3、flutter运行报错的处理
+
+flutter run --no-sound-null-safety
+
