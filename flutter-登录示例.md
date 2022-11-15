@@ -4,60 +4,94 @@
 
 ## 一、登录页面
 
-import 'package:flutter/material.dart';
-import 'package:github_flutter_client/common/wanLogin.dart';
-import 'package:github_flutter_client/models/WanUser.dart';
+
+
 
 
 class LoginRoute extends StatefulWidget {
+
   @override
   State<StatefulWidget> createState() {
     // TODO: implement createState
+
     return new _LoginState();
+
   }
 }
 
 class _LoginState extends State<LoginRoute> {
+
   TextEditingController nameController = new TextEditingController();
+
   TextEditingController pwdController = new TextEditingController();
 
   @override
   Widget build(BuildContext context) {
-    // TODO: implement build
+
     return MaterialApp(
+
       home: Scaffold(
+
         appBar: AppBar(
+
           title: Text("login page"),
+
         ),
         body: Padding(
+
           padding: const EdgeInsets.all(20),
+
           child: Column(
+
             children: [
+
               TextField(
+
                 autofocus: true,
+
                 decoration: InputDecoration(
+
                   labelText: "用户名",
+
                   hintText: "注册时填写的用户名或邮箱",
+
                   prefixIcon: Icon(Icons.person),
+
                 ),
+
                 controller: nameController,
+
               ),
               TextField(
+
                 autofocus: true,
+
                 decoration: InputDecoration(
+
                   labelText: "密码",
+
                   hintText: "登录密码",
+
                   prefixIcon: Icon(Icons.person),
+
                 ),
+
                 controller: pwdController,
+
                 obscureText: true,
               ),
               Padding(
+
                 padding: const EdgeInsets.only(top: 50),
+
                 child: ElevatedButton(
+
                   onPressed: () {
+
                     onLogin();
+
                   },
+
                   child: Text("登录"),
                 ),
               ),
@@ -82,24 +116,35 @@ class _LoginState extends State<LoginRoute> {
 class Wanandroid{
 
   Future login(String userName, String pwd) async{
+
     Dio dio = Dio();
 
     dio.options..baseUrl = 'https://www.wanandroid.com/';
 
     // 添加拦截器
     dio.interceptors
+
       ..add(LogInterceptor(
+
         requestHeader: true,
+
         requestBody: true,
+
         responseHeader: true,
+
         responseBody: true,
+
       ));
 
     // 发起请求
     Response response = await dio.post('user/login',
+
         data: FormData.fromMap({
+
           "username": userName,
+
           "password": pwd,
+
         }));
 
    //待运行打印出json数据，自动转换实体类
@@ -110,7 +155,11 @@ class Wanandroid{
 
 ## 三、运行，控制台输出json
 
-flutter: {"data":{"admin":false,"chapterTops":[],"coinCount":10,"collectIds":[],"email":"","icon":"","id":142588,"nickname":"flyxianable","password":"","publicName":"flyxianable","token":"","type":0,"username":"flyxianable"},"errorCode":0,"errorMsg":""}
+flutter: {"data":{"admin":false,"chapterTops":[],"coinCount":10,"collectIds":
+
+[],"email":"","icon":"","id":142588,"nickname":"flyxianable","password":"","publicName":"flyxianable","token":"","type":0,
+
+"username":"flyxianable"},"errorCode":0,"errorMsg":""}
 
 
 ## 四、使用网站生成dart实体类
