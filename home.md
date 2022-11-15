@@ -12,7 +12,7 @@
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E9%85%8D%E7%BD%AE
 
 
-###  2、Flutter dart语言及基础组件
+###  2、Flutter dart语言及基础组件集合及示例
 
 https://github.com/flyxianable/study-flutter/wiki/Flutter-dart%E8%AF%AD%E8%A8%80%E5%8F%8A%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6
 
