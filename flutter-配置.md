@@ -21,5 +21,15 @@
 
 ## 3、flutter运行报错的处理
 
+**错误提示：**
+
+Error: Cannot run with sound null safety, because the following dependencies
+    don't support null safety:
+
+     - package:dio
+     - package:http_parser
+
+**解决方式：使用安全模式运行**
+
 flutter run --no-sound-null-safety
 
