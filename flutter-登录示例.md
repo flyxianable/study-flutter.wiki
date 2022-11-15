@@ -180,6 +180,7 @@ String wanUserToJson(WanUser data) => json.encode(data.toJson());
 class WanUser {
 
   //省略
+
 }
 
 ## 六、使用实体类解析json
