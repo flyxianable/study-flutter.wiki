@@ -7,35 +7,32 @@
      https://juejin.cn/post/6844903874617147399
 
 
-###  1、Flutter dart语言及基础组件
-
-https://github.com/flyxianable/study-flutter/wiki/Flutter-dart%E8%AF%AD%E8%A8%80%E5%8F%8A%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6
-
-2、flutter滚动组件集合及示例
-
-https://github.com/flyxianable/study-flutter/wiki/flutter%E6%BB%9A%E5%8A%A8%E7%BB%84%E4%BB%B6
-
-
-### 12、flutter点击事件
-
-https://github.com/flyxianable/study-flutter/wiki/flutter%E7%82%B9%E5%87%BB%E4%BA%8B%E4%BB%B6
-
-### 13、导航返回拦截
-
-https://github.com/flyxianable/study-flutter/wiki/%E5%AF%BC%E8%88%AA%E8%BF%94%E5%9B%9E%E6%8B%A6%E6%88%AA
-
-### 14、json转dart实体类
-
-https://app.quicktype.io/
-
-### 15、flutter配置设置记录
+### 1、flutter配置设置记录
 
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E9%85%8D%E7%BD%AE
 
-### 16、flutter 登录示例
+
+###  2、Flutter dart语言及基础组件
+
+https://github.com/flyxianable/study-flutter/wiki/Flutter-dart%E8%AF%AD%E8%A8%80%E5%8F%8A%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6
+
+### 3、flutter滚动组件集合及示例
+
+https://github.com/flyxianable/study-flutter/wiki/flutter%E6%BB%9A%E5%8A%A8%E7%BB%84%E4%BB%B6
+
+### 4、flutter点击事件
+
+https://github.com/flyxianable/study-flutter/wiki/flutter%E7%82%B9%E5%87%BB%E4%BA%8B%E4%BB%B6
+
+### 5、导航返回拦截
+
+https://github.com/flyxianable/study-flutter/wiki/%E5%AF%BC%E8%88%AA%E8%BF%94%E5%9B%9E%E6%8B%A6%E6%88%AA
+
+### 6、json转dart实体类
+
+https://app.quicktype.io/
+
+### 7、flutter 登录示例
 
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E7%99%BB%E5%BD%95%E7%A4%BA%E4%BE%8B
 
-
-
-  
