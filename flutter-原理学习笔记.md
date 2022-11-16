@@ -7,11 +7,30 @@ https://segmentfault.com/a/1190000038827450
 
 https://www.jianshu.com/p/866dad2d2c81
 
+https://skia.org/
+
+
 ## 1、Android、iOS、flutter UI框架
 
 ![image](https://user-images.githubusercontent.com/2321886/202072403-86706750-36af-4b7f-8ce9-161514226eba.png)
 
 ## 2、Skia介绍
+
+**【skia.org官网介绍 https://skia.org/about/】**
+
+Skia is an open source 2D graphics library which provides common APIs that work across a variety of hardware and software platforms. It serves as the graphics engine for Google Chrome and ChromeOS, Android, Flutter, and many other products. 
+
+Skia is sponsored and managed by Google, but is available for use by anyone under the BSD Free Software License. While engineering of the core components is done by the Skia development team, we consider contributions from any source.
+
+**用户谷歌翻译一下：**
+
+Skia 是一个开源 2D 图形库，它提供适用于各种硬件和软件平台的通用 API。 它作为 Google Chrome 和 ChromeOS、Android、Flutter 和许多其他产品的图形引擎。
+
+Skia 由 Google 赞助和管理，但任何人都可以在 BSD 自由软件许可下使用。 虽然核心组件的工程由 Skia 开发团队完成，但我们会考虑来自任何来源的贡献。
+
+**【具体介绍和特性】**
+
+Skia 是一个开源 2D 图形库，它提供适用于各种硬件和软件平台的通用 API。 它作为 Google Chrome 和 ChromeOS、Android、Flutter 和许多其他产品的图形引擎。
 
 Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前身是一个向量绘图软件。2005 年被 Google 公司收购后，因为其出色的绘制表现被广泛应用在 Chrome 和 Android 等核心产品上。Skia 在图形转换、文字渲染、位图渲染方面都表现卓越，并提供了开发者友好的 API。
 
