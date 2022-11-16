@@ -11,7 +11,7 @@
 
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E9%85%8D%E7%BD%AE
 
-2、flutter 绘制原理学习笔记
+### 2、flutter 绘制原理学习笔记
 
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E5%8E%9F%E7%90%86%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0
 
