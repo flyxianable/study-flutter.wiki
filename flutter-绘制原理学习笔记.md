@@ -1,5 +1,4 @@
 
-# 一、绘制原理
 
 **【参考】**
 
@@ -10,11 +9,11 @@ https://www.jianshu.com/p/866dad2d2c81
 https://skia.org/
 
 
-## 1、Android、iOS、flutter UI框架
+## 一、Android、iOS、flutter UI框架
 
 ![image](https://user-images.githubusercontent.com/2321886/202072403-86706750-36af-4b7f-8ce9-161514226eba.png)
 
-## 2、Skia介绍
+## 二、Skia介绍
 
 **【skia.org官网介绍 https://skia.org/about/】**
 
@@ -38,19 +37,19 @@ Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前
 
 底层渲染能力统一了，上层开发接口和功能体验也就随即统一了，开发者再也不用操心平台相关的渲染特性了。也就是说，Skia 保证了同一套代码调用在 Android 和 iOS 平台上的渲染效果是完全一致的。
 
-### （1）Skia框架
+### 1、Skia框架
 
 ![image](https://user-images.githubusercontent.com/2321886/202073221-de525cbf-4eb5-4c76-8866-2f3a30e68a97.png)
 
-### （2）Skia渲染层次
+### 2、Skia渲染层次
 
 ![image](https://user-images.githubusercontent.com/2321886/202073378-caf6f1b1-cb46-4f1b-9dd8-63209113947e.png)
 
-### （3）Skia CPU渲染原理图
+### 3、Skia CPU渲染原理图
 
 ![image](https://user-images.githubusercontent.com/2321886/202073533-f4c395f6-f3e5-48c7-92c1-02293824d05e.png)
 
-### （4）Skia GPU渲染原理图
+### 4、Skia GPU渲染原理图
 
 ![image](https://user-images.githubusercontent.com/2321886/202073603-03250c2d-e78a-41ae-8881-22a0fd1fa0b6.png)
 
@@ -67,26 +66,26 @@ Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前
 4）根据软硬件平台的不同选用不同的底层API
 
 
-### （5）skia点阵字体绘制原理
+### 5、skia点阵字体绘制原理
 
-####a、文字绘制流程如下:
+#### （1）文字绘制流程如下:
 
 ![image](https://user-images.githubusercontent.com/2321886/202075443-df1c66ec-a7d8-4951-a6a6-c3c93d16153a.png)
 
-####b、矢量字体绘制原理:
+#### （2）矢量字体绘制原理:
 
 ![image](https://user-images.githubusercontent.com/2321886/202075508-c8394606-61ad-43fc-a795-2dcae19aca5a.png)
 
-### （5）skia图片绘制原理
+### 6、skia图片绘制原理
 
 ![image](https://user-images.githubusercontent.com/2321886/202075753-c1308bb6-c2a4-4ffe-ba44-ac16d9ac337d.png)
 
 
-####a、Skia压缩格式图片绘制原理
+#### （1）Skia压缩格式图片绘制原理
 
 ![image](https://user-images.githubusercontent.com/2321886/202075820-a97b795d-5096-404f-ac54-c3658498a557.png)
 
-####b、Skia支持的压缩格式图片如下
+#### （2）Skia支持的压缩格式图片如下
 
 
 格式 | 优点 | 缺点 | 场景 | 依赖解码库
@@ -98,7 +97,7 @@ webp | 比jpeg压缩率更高，支持有损和无损压缩，支持动画、透
 
 
 
-## 3、与原生、RN的对比
+## 三、与原生、RN的对比
 
 ![image](https://user-images.githubusercontent.com/2321886/202074755-0833702a-ed8e-434b-b751-3ae0c61fb898.png)
 
