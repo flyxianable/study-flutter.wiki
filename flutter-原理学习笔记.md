@@ -1,5 +1,5 @@
 
-# 一、绘制原理
+## 一、绘制原理
 
 **【参考】**
 
@@ -7,11 +7,11 @@ https://segmentfault.com/a/1190000038827450
 
 https://www.jianshu.com/p/866dad2d2c81
 
-1、Android、iOS、flutter UI框架
+### 1、Android、iOS、flutter UI框架
 
 ![image](https://user-images.githubusercontent.com/2321886/202072403-86706750-36af-4b7f-8ce9-161514226eba.png)
 
-2、Skia介绍
+### 2、Skia介绍
 
 Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前身是一个向量绘图软件。2005 年被 Google 公司收购后，因为其出色的绘制表现被广泛应用在 Chrome 和 Android 等核心产品上。Skia 在图形转换、文字渲染、位图渲染方面都表现卓越，并提供了开发者友好的 API。
 
@@ -19,25 +19,25 @@ Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前
 
 底层渲染能力统一了，上层开发接口和功能体验也就随即统一了，开发者再也不用操心平台相关的渲染特性了。也就是说，Skia 保证了同一套代码调用在 Android 和 iOS 平台上的渲染效果是完全一致的。
 
-3、Skia框架
+### 3、Skia框架
 
 ![image](https://user-images.githubusercontent.com/2321886/202073221-de525cbf-4eb5-4c76-8866-2f3a30e68a97.png)
 
-4、Skia渲染层次
+### 4、Skia渲染层次
 
 ![image](https://user-images.githubusercontent.com/2321886/202073378-caf6f1b1-cb46-4f1b-9dd8-63209113947e.png)
 
-5、Skia CPU渲染原理图
+### 5、Skia CPU渲染原理图
 
 ![image](https://user-images.githubusercontent.com/2321886/202073533-f4c395f6-f3e5-48c7-92c1-02293824d05e.png)
 
-6、Skia GPU渲染原理图
+### 6、Skia GPU渲染原理图
 
 ![image](https://user-images.githubusercontent.com/2321886/202073603-03250c2d-e78a-41ae-8881-22a0fd1fa0b6.png)
 
-GPU的并行运算能力强，目前大部分移动设备都采用的是GPU渲染。
+**GPU的并行运算能力强，目前大部分移动设备都采用的是GPU渲染。**
 
-skia GPU渲染流程如下：
+**skia GPU渲染流程如下：**
 
 1）发起绘图，先调用SKCanvas的绘图函数drawRect，传入左上角和右下角顶点坐标。
 
