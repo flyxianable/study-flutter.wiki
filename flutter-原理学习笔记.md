@@ -48,7 +48,38 @@ Skia 是一款用 C++ 开发的、性能彪悍的 2D 图像绘制引擎，其前
 4）根据软硬件平台的不同选用不同的底层API
 
 
-## 3、与原声、RN的对比
+### （5）skia点阵字体绘制原理
+
+####a、文字绘制流程如下:
+
+![image](https://user-images.githubusercontent.com/2321886/202075443-df1c66ec-a7d8-4951-a6a6-c3c93d16153a.png)
+
+####b、矢量字体绘制原理:
+
+![image](https://user-images.githubusercontent.com/2321886/202075508-c8394606-61ad-43fc-a795-2dcae19aca5a.png)
+
+### （5）skia图片绘制原理
+
+![image](https://user-images.githubusercontent.com/2321886/202075753-c1308bb6-c2a4-4ffe-ba44-ac16d9ac337d.png)
+
+
+####a、Skia压缩格式图片绘制原理
+
+![image](https://user-images.githubusercontent.com/2321886/202075820-a97b795d-5096-404f-ac54-c3658498a557.png)
+
+####b、Skia支持的压缩格式图片如下
+
+
+格式 | 优点 | 缺点 | 场景 | 依赖解码库
+-- | -- | -- | -- | --
+gif | 文件小，支持动画、透明，无兼容性问题 | 只支持种颜色，且透明度只有1位，有白边和锯齿 | 简单的动图 | libgifcodec
+jpg | 支持位真彩色，压缩率高 | 有损压缩，不支持透明通道 | 色彩丰富的图片 | libjpeg-turbo
+png | 无损压缩，支持透明，简单图片尺寸小 | 不支持动画，压缩率低 | logo/icon/透明图 | libpng
+webp | 比jpeg压缩率更高，支持有损和无损压缩，支持动画、透明通道 | 谷歌自研格式，部分平台不支持。 | 支持有损和无损压缩格式，支持动画 | libwebp
+
+
+
+## 3、与原生、RN的对比
 
 ![image](https://user-images.githubusercontent.com/2321886/202074755-0833702a-ed8e-434b-b751-3ae0c61fb898.png)
 
