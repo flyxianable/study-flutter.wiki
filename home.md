@@ -41,3 +41,15 @@ https://app.quicktype.io/
 
 https://github.com/flyxianable/study-flutter/wiki/flutter-%E7%99%BB%E5%BD%95%E7%A4%BA%E4%BE%8B
 
+### 9、与原生通信
+
+Flutter 通过 PlatformChannel 与原生进行交互，其中 PlatformChannel 分为三种：
+
+BasicMessageChannel ：用于传递字符串和半结构化的信息。
+
+MethodChannel ：用于传递方法调用（method invocation）。
+
+EventChannel : 用于数据流（event streams）的通信。
+
+
+
