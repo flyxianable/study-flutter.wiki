@@ -39,6 +39,7 @@ var fits = [BoxFit.contain, BoxFit.cover, BoxFit.fill, BoxFit.fitWidth, BoxFit.f
 Widget buildImageFit(int index) {
 
   return Padding(
+
     padding: const EdgeInsets.all(20),
     child: Column(
       children: [
