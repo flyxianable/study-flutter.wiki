@@ -45,7 +45,9 @@ Widget buildImageFit(int index) {
       children: [
         Row(
           children: [
+
             Image.asset(
+
               "assets/images/putao.jpeg",
               width: 200,
               height: 200,
@@ -53,6 +55,7 @@ Widget buildImageFit(int index) {
             ),
             Padding(
               padding: const EdgeInsets.only(left: 40),
+
               child: Text(fits[index].name),
             ),
           ],
@@ -65,7 +68,9 @@ Widget buildImageFit(int index) {
 Widget buildDivider() {
 
   return Divider(
+
     height: 2.0,
+
     color: Colors.red,
   );
 }
