@@ -63,6 +63,7 @@ Widget buildImageFit(int index) {
 }
 
 Widget buildDivider() {
+
   return Divider(
     height: 2.0,
     color: Colors.red,
