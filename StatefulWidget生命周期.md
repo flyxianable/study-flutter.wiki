@@ -78,23 +78,21 @@ initState 是相反的。
 
    ###  1、进入页面调用顺序
 
-      I/flutter (21668): createState
+      createState
 
-      I/flutter (21668): initState
+      initState
 
-      I/flutter (21668): _startTimer
+      didChangeDependencies
 
-      I/flutter (21668): didChangeDependencies
+      build
 
-      I/flutter (21668): build
-
-       I/flutter (21668): addPostFrameCallback
+      addPostFrameCallback
 
    ### 2、关闭页面调用顺序
 
-     I/flutter (21668): deactivate
+      deactivate
 
-     I/flutter (21668): dispose
+      dispose
 
       
       
